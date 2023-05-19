@@ -22,6 +22,7 @@ class MiClase:
         
         pass
 */
+
 Crea una instancia de la clase: Para crear un objeto, simplemente llama al nombre de la clase seguido de paréntesis, opcionalmente proporcionando los valores de los atributos si la clase tiene un método especial llamado __init__, también conocido como constructor.
 
 /*
