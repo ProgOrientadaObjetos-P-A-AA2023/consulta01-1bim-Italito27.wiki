@@ -30,3 +30,10 @@ Crea una instancia de la clase: Para crear un objeto, simplemente llama al nombr
       objeto = MiClase(valor1, valor2)
 
 */
+
+
+https://kinsta.com/es/blog/programacion-orientada-objetos-python/#:~:text=Un%20objeto%20en%20Python%20es,cosas%20reales%20que%20te%20rodean.&text=Una%20calculadora%20puede%20ser%20un%20objeto.
+
+https://uniwebsidad.com/libros/python/capitulo-5/programacion-orientada-a-objetos
+
+https://aprendepython.es/core/modularity/oop/
