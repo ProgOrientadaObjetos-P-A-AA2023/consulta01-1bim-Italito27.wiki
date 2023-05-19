@@ -83,3 +83,8 @@ se pueden definir con el decorador @staticmethod y no aceptan como parámetro ni
 Por lo tanto el uso de los métodos estáticos pueden resultar útil para indicar que un método no modificará el estado de la instancia ni de la clase. Es cierto que se podría hacer lo mismo con un método de instancia por ejemplo, pero a veces resulta importante indicar de alguna manera estas peculiaridades, evitando así futuros problemas y malentendidos.
 
 En otras palabras, los métodos estáticos se podrían ver como funciones normales, con la salvedad de que van ligadas a una clase concreta.
+
+
+(https://ellibrodepython.com/metodos-estaticos-clase-python)
+(https://keepcoding.io/blog/crear-el-metodo-dentro-de-una-clase-de-python/)
+(https://docs.python.org/es/3/tutorial/classes.html#class-objects)
