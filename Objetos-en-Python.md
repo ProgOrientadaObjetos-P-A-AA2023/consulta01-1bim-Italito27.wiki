@@ -8,5 +8,21 @@ Las clases por sí mismas, no son más que modelos que nos servirán para crear 
 Los objetos se crean mediante la instanciación de una clase.
 
 Define una clase: Primero, define una clase utilizando la palabra clave class, seguida del nombre de la clase y dos puntos. Dentro de la clase, puedes definir atributos y métodos.
+/*
 
+class MiClase:
+    def __init__(self, atributo1, atributo2):
+        self.atributo1 = atributo1
+        self.atributo2 = atributo2
+        
+    def metodo(self):
+        
+        pass
+*/
 Crea una instancia de la clase: Para crear un objeto, simplemente llama al nombre de la clase seguido de paréntesis, opcionalmente proporcionando los valores de los atributos si la clase tiene un método especial llamado __init__, también conocido como constructor.
+
+/*
+
+objeto = MiClase(valor1, valor2)
+
+*/
