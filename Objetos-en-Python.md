@@ -11,8 +11,11 @@ Define una clase: Primero, define una clase utilizando la palabra clave class, s
 /*
 
 class MiClase:
+
     def __init__(self, atributo1, atributo2):
+
         self.atributo1 = atributo1
+
         self.atributo2 = atributo2
         
     def metodo(self):
@@ -23,6 +26,6 @@ Crea una instancia de la clase: Para crear un objeto, simplemente llama al nombr
 
 /*
 
-objeto = MiClase(valor1, valor2)
+      objeto = MiClase(valor1, valor2)
 
 */
